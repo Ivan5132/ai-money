@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Money 2026 - Share to Unlock</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      max-width: 520px;
+      width: 100%;
+      border-radius: 18px;
+      padding: 30px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 28px;
+      margin-bottom: 15px;
+      color: #222;
+    }
+
+    p {
+      color: #555;
+      line-height: 1.6;
+      margin-bottom: 16px;
+    }
+
+    ul {
+      text-align: left;
+      margin: 20px auto;
+      max-width: 320px;
+      color: #333;
+      line-height: 1.8;
+    }
+
+    .counter {
+      background: #eef3ff;
+      color: #1a56db;
+      padding: 12px;
+      border-radius: 12px;
+      margin: 20px 0;
+      font-weight: bold;
+    }
+
+    .buttons {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    button {
+      border: none;
+      padding: 14px;
+      border-radius: 12px;
+      font-size: 15px;
+      color: white;
+      cursor: pointer;
+      transition: transform 0.15s ease;
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+    }
+
+    .whatsapp { background: #25D366; }
+    .facebook { background: #1877F2; }
+    .linkedin { background: #0A66C2; }
+    .tiktok { background: #111; }
+
+    #unlock {
+      display: none;
+      margin-top: 25px;
+    }
+
+    .unlock-btn {
+      display: inline-block;
+      background: #ff5722;
+      color: white;
+      text-decoration: none;
+      padding: 15px 25px;
+      border-radius: 12px;
+      font-weight: bold;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>People are making money with AI in 2026</h1>
+
+    <p>Most are starting with just a phone.</p>
+
+    <p>Here are 5 easy ways beginners are doing it:</p>
+
+    <ul>
+      <li>Writing content</li>
+      <li>Creating videos</li>
+      <li>Selling designs</li>
+      <li>Translating text</li>
+      <li>Running simple online tasks</li>
+    </ul>
+
+    <p>Share this with 3 people to unlock the full guide 👇</p>
+
+    <div class="counter">
+      Shares completed: <span id="shareCount">0</span> / 3
+    </div>
+
+    <div class="buttons">
+      <button class="whatsapp" onclick="shareWhatsApp()">Share on WhatsApp</button>
+      <button class="facebook" onclick="shareFacebook()">Share on Facebook</button>
+      <button class="linkedin" onclick="shareLinkedIn()">Share on LinkedIn</button>
+      <button class="tiktok" onclick="shareTikTok()">Share on TikTok</button>
+    </div>
+
+    <div id="unlock">
+      <a class="unlock-btn" href="https://www.profitablecpmratenetwork.com/krqa1nruyy?key=4864fd4d1f8f8da073d6ec7ebeafb237" target="_blank">
+        View Full Guide
+      </a>
+    </div>
+  </div>
+
+  <script>
+    let shares = 0;
+
+    const shareText = encodeURIComponent(
+      'People are making money with AI in 2026 using only a phone. Check this out: https://yourlandingpagelink.com'
+    );
+
+    function addShare() {
+      if (shares < 3) {
+        shares++;
+        document.getElementById('shareCount').textContent = shares;
+      }
+
+      if (shares >= 3) {
+        document.getElementById('unlock').style.display = 'block';
+      }
+    }
+
+    function shareWhatsApp() {
+      window.open(`https://wa.me/?text=${shareText}`, '_blank');
+      addShare();
+    }
+
+    function shareFacebook() {
+      window.open(
+        'https://www.facebook.com/sharer/sharer.php?u=https://yourlandingpagelink.com',
+        '_blank'
+      );
+      addShare();
+    }
+
+    function shareLinkedIn() {
+      window.open(
+        'https://www.linkedin.com/sharing/share-offsite/?url=https://yourlandingpagelink.com',
+        '_blank'
+      );
+      addShare();
+    }
+
+    function shareTikTok() {
+      navigator.clipboard.writeText('https://yourlandingpagelink.com');
+      alert('Link copied. Paste it into TikTok and share it with 3 people.');
+      addShare();
+    }
+  </script>
+</body>
+</html>
